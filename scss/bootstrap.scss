@@ -1,0 +1,26 @@
+/* bootstrap overrides - these need to be set BEFORE the import below */
+
+// main font of the site
+$font-family: 'satoshi', sans-serif;
+
+// spacing scale
+// added 6, 7 and 8 on top of bootstrap's default 0-5 (needed for mt-6, mb-7, mb-8)
+$spacer: 1rem !default;
+$spacers: (
+  0: 0,
+  1: $spacer * 0.25,
+  2: $spacer * 0.5,
+  3: $spacer,
+  4: $spacer * 1.5,
+  5: $spacer * 3,
+  6: $spacer * 5,
+  7: $spacer * 8,
+  8: $spacer * 10,
+) !default;
+
+// lets me use classes like mt-n3
+$enable-negative-margins: true;
+
+
+/* pull in the full bootstrap source */
+@import '../node_modules/bootstrap/scss/bootstrap';

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://fonts.cdnfonts.com/css/satoshi" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/font-awesome.css" />
+    <link rel="stylesheet" href="css/bootstrap.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <title>SHOP.CO</title>
+  </head>
+  <body>
+    <!-- top promo bar -->
+    <div class="alert bg-black alert-dismissible rounded-0 fade show d-flex justify-content-center align-items-center p-3" role="alert">
+      <div class="promo-text text-white text-center small-txt">
+        Sign up and get 20% off to your first order. <a href="#footer" class="alert-link text-white">Sign Up Now</a>
+      </div>
+
+      <button type="button" class="btn-close btn-close-white d-md-block d-none" data-bs-dismiss="alert"></button>
+    </div>
+
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg bg-white sticky-top">
+      <div class="container">
+        <!-- burger (mobile only) -->
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon toggler-dark"></span>
+        </button>
+
+        <!-- logo -->
+        <a href="#" class="navbar-brand">
+          <h2 class="text-black font-integral fs-2 brand-name">SHOP.CO</h2>
+        </a>
+
+        <!-- search + cart / profile icons -->
+        <div class="nav-actions d-flex gap-4 align-items-center justify-content-end flex-grow-1 ms-lg-4 order-lg-3">
+          <div class="input-group rounded-pill overflow-hidden d-none d-lg-flex flex-grow-1 nav-search">
+            <span class="input-group-text border-0 search-ico"><i class="fas fa-search"></i></span>
+            <input type="text" class="form-control border-0" style="background-color:#F0F0F0;" placeholder="Search for products...">
+          </div>
+
+          <div class="nav-icons d-flex align-items-center gap-3">
+            <img src="images/search.svg" class="d-lg-none" alt="search">
+            <img src="images/cart.svg" alt="cart">
+            <img src="images/user.svg" alt="user">
+          </div>
+        </div>
+
+        <!-- menu links -->
+        <div class="collapse navbar-collapse flex-grow-0 order-lg-2" id="mainMenu">
+          <ul class="navbar-nav gap-lg-3 flex-grow-1 mx-auto mx-xl-5 justify-content-center align-items-center">
+            <li class="nav-item">
+              <div class="dropdown">
+                <button class="btn bg-white" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Shop <i class="fas fa-chevron-down"></i>
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="category.html">Casual</a></li>
+                  <li><a class="dropdown-item" href="category.html">Formal</a></li>
+                  <li><a class="dropdown-item" href="category.html">Party</a></li>
+                  <li><a class="dropdown-item" href="category.html">Gym</a></li>
+                </ul>
+              </div>
+            </li>
+            <li class="nav-item">
+              <a href="#top-selling" class="nav-link text-black">On Sale</a>
+            </li>
+            <li class="nav-item">
+              <a href="#new-arrivals" class="nav-link text-black">New Arrivals</a>
+            </li>
+            <li class="nav-item">
+              <a href="#brands" class="nav-link text-black">Brands</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

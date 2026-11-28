@@ -1,0 +1,79 @@
+// ==========================================================
+//  SHOP.CO - main stylesheet
+//  bootstrap does most of the heavy lifting, this file only
+//  has the bits that bootstrap can't do out of the box
+//  (all sizes are taken straight from the figma file)
+// ==========================================================
+
+
+// ---------- colours i keep reusing ----------
+$ink:          #000;
+$text-muted:   #00000099;   // 60% black - used for most paragraph text
+$text-faded:   #00000066;   // 40% black - old price
+$grey-bg:      #F0F0F0;
+$hero-bg:      #F2F0F1;
+$sale-red:     #FF3333;
+$sale-red-bg:  #FF33331A;
+$verified:     #01AB31;
+
+
+// ---------- fonts ----------
+// satoshi comes from cdnfonts (linked in the html head)
+body {
+    font-family: 'satoshi', serif;
+}
+
+// heading font, the files are inside /webfonts
+@font-face {
+    font-family: "Integral CF";
+    src:
+        url(../webfonts/IntegralCF/IntegralCFBold.woff2) format("woff2"),
+        url(../webfonts/IntegralCF/IntegralCFBold.woff) format("woff");
+}
+
+
+// ---------- small helpers ----------
+.small-txt {
+    font-size: 14px;
+}
+
+.font-integral {
+    font-family: "Integral CF", sans-serif;
+    font-weight: 700;
+    color: $ink;
+}
+
+.txt-muted {
+    color: $text-muted;
+}
+
+
+// ---------- navbar ----------
+// default toggler icon is grey, figma wants it pure black
+.toggler-dark {
+    --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba(0, 0, 0, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+.navbar {
+    transition: all 0.5s ease-in-out;
+}
+
+.brand-name {
+    text-align: start;
+}
+
+.nav-search {
+    max-width: 577px;
+}
+
+.input-group-text.search-ico {
+    background-color: $grey-bg;
+    color: rgba(0, 0, 0, 0.4);
+}
+
+// mobile (landscape)
+@media (max-width: 768px) {
+    .promo-text {
+        font-size: 12px;
+    }
+}
