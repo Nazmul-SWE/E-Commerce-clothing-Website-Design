@@ -47,6 +47,16 @@ body {
     color: $text-muted;
 }
 
+.section-title {
+    font-size: 48px;
+}
+
+// bootstrap's line-through is a bit too thick for the design
+.price-strike {
+    text-decoration: line-through;
+    text-decoration-thickness: 1.5px;
+}
+
 
 //navbar 
 // default toggler icon is grey, figma wants it pure black
@@ -116,6 +126,44 @@ body {
         height: 56px;
         width: 56px;
     }
+}
+
+
+//brands strip
+.brand-strip {
+    background-color: $ink;
+}
+
+
+//product cards
+.product-thumb {
+    position: relative;
+    left: 14px;
+}
+
+.product-thumb img {
+    height: 298px;
+}
+
+.card-title {
+    white-space: nowrap;
+}
+
+.price-old {
+    color: $text-faded;
+}
+
+// the red "-20%" pill
+.badge.off-badge {
+    font-size: 12px;
+    font-weight: 500;
+    width: 58px;
+    height: 28px;
+    background-color: $sale-red-bg;
+    color: $sale-red;
+    padding: 6px 14px 6px 14px;
+    position: relative;
+    top: 8px;
 }
 
 
