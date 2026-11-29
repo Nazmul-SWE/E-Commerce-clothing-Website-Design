@@ -1,4 +1,4 @@
-
+//
 //  SHOP.CO - main stylesheet
 //  bootstrap does most of the heavy lifting, this file only
 //  has the bits that bootstrap can't do out of the box
@@ -6,7 +6,7 @@
 
 
 
-//  colours i keep reusing 
+//colours i keep reusing
 $ink:          #000;
 $text-muted:   #00000099;   // 60% black - used for most paragraph text
 $text-faded:   #00000066;   // 40% black - old price
@@ -17,7 +17,7 @@ $sale-red-bg:  #FF33331A;
 $verified:     #01AB31;
 
 
-// fonts 
+//fonts 
 // satoshi comes from cdnfonts (linked in the html head)
 body {
     font-family: 'satoshi', serif;
@@ -32,7 +32,7 @@ body {
 }
 
 
-//  small helpers 
+//small helpers
 .small-txt {
     font-size: 14px;
 }
@@ -43,10 +43,6 @@ body {
     color: $ink;
 }
 
-.txt-muted {
-    color: $text-muted;
-}
-
 .section-title {
     font-size: 48px;
 }
@@ -55,6 +51,15 @@ body {
 .price-strike {
     text-decoration: line-through;
     text-decoration-thickness: 1.5px;
+}
+
+.txt-muted {
+    color: $text-muted;
+}
+
+// hide the scrollbar on the product rows but keep them scrollable
+.h-scroll {
+    scrollbar-width: none;
 }
 
 
@@ -119,24 +124,15 @@ body {
 }
 
 
-//brands strip
+// brands strip 
 .brand-strip {
     background-color: $ink;
 }
 
 
-//product cards 
-.product-thumb {
-    position: relative;
-    left: 14px;
-}
-
+// product cards 
 .product-thumb img {
     height: 298px;
-}
-
-.card-title {
-    white-space: nowrap;
 }
 
 .price-old {
@@ -152,13 +148,57 @@ body {
     background-color: $sale-red-bg;
     color: $sale-red;
     padding: 6px 14px 6px 14px;
-    position: relative;
-    top: 8px;
+}
+
+
+//browse by style
+.style-box {
+    background-color: $grey-bg;
+}
+
+.style-card {
+    height: 289px;
+    transition: all 0.3s ease-in-out;
+
+    &:hover {
+        transform: scale(1.05);
+    }
+}
+
+.style-card .card-title {
+    font-size: 36px;
+}
+
+// each picture needed its own position to look like the figma crop
+.img-casual {
+    position: absolute;
+    transform: scaleX(-1) scale(2.5);
+    top: 45%;
+    left: -15%;
+}
+
+.img-formal {
+    position: absolute;
+    top: -2%;
+    left: 64%;
+    transform: scale(1.5);
+}
+
+.img-party {
+    position: absolute;
+    top: -50%;
+    left: 15%;
+}
+
+.img-gym {
+    position: absolute;
+    top: -45%;
+    left: 25%;
 }
 
 
 
-//  responsive stuff (big screens -> small screens)
+//  responsive stuff
 
 
 // laptops
@@ -243,6 +283,19 @@ body {
             top: 300px;
         }
     }
+
+    .section-title {
+        font-size: 32px;
+    }
+
+    .product-thumb img {
+        width: 198px;
+        height: 200px;
+    }
+
+    .card-title {
+        font-size: 15px !important;
+    }
 }
 
 // small phones
@@ -271,5 +324,32 @@ body {
     .hero-stat {
         h2 { font-size: 24px !important; }
         p  { font-size: 12px !important; }
+    }
+
+    .first-card {
+        margin-left: 10px;
+    }
+
+    .rating {
+        font-size: 12px;
+
+        p {
+            margin-bottom: 0.5rem;
+        }
+    }
+
+    .price-row {
+        gap: 0.3rem !important;
+
+        span {
+            font-size: 10px !important;
+            width: 42px !important;
+            height: 20px !important;
+        }
+    }
+
+    .price-now,
+    .price-old {
+        font-size: 20px !important;
     }
 }

@@ -148,13 +148,15 @@
     <section id="new-arrivals" class="arrivals my-5">
       <div class="container">
         <div class="row">
-          <div class="col-12">
+          <div class="col-12 align-items-center text-center">
             <h2 class="font-integral section-title text-uppercase">New Arrivals</h2>
           </div>
         </div>
 
-        <div class="row my-3">
-          <div class="col-3">
+        <div class="overflow-auto h-scroll">
+        <!-- cards scroll sideways on small screens -->
+        <div class="row my-3 flex-nowrap g-3">
+          <div class="col-lg-3 col-sm-6 col-7 first-card">
             <div class="card border-0">
               <div class="product-thumb">
                 <img src="images/new-arrivals-1.png" alt="" class="card-img-top rounded-4 img-fluid">
@@ -179,7 +181,7 @@
               </div>
             </div>
           </div>
-          <div class="col-3">
+          <div class="col-lg-3 col-sm-6 col-7">
             <div class="card border-0">
               <div class="product-thumb">
                 <img src="images/new-arrivals-2.png" alt="" class="card-img-top rounded-4 img-fluid">
@@ -205,7 +207,7 @@
               </div>
             </div>
           </div>
-          <div class="col-3">
+          <div class="col-lg-3 col-sm-6 col-7">
             <div class="card border-0">
               <div class="product-thumb">
                 <img src="images/new-arrivals-3.png" alt="" class="card-img-top rounded-4 img-fluid">
@@ -230,7 +232,7 @@
               </div>
             </div>
           </div>
-          <div class="col-3">
+          <div class="col-lg-3 col-sm-6 col-7">
             <div class="card border-0">
               <div class="product-thumb">
                 <img src="images/new-arrivals-4.png" alt="" class="card-img-top rounded-4 img-fluid">
@@ -258,10 +260,68 @@
             </div>
           </div>
         </div>
+        </div>
 
         <div class="row">
-          <div class="col-2 offset-4 d-grid">
+          <div class="col-lg-2 offset-lg-5 col-md-4 offset-md-4 col-12 d-grid">
             <a href="category.html" class="btn btn-lg btn-outline-secondary text-black fs-6 rounded-5" style="border: solid 2px #0000001A;">View All</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--BROWSE BY STYLE-->
+    <section class="browse-style mt-6 mb-3 mx-0">
+      <div class="container py-5 rounded-4 style-box">
+        <div class="row mb-5">
+          <div class="col-10">
+            <h2 class="font-integral section-title text-uppercase">BROWSE BY dress STYLE</h2>
+          </div>
+        </div>
+
+        <div class="row mx-3 mt-3 mb-3 gy-3">
+          <div class="col-4">
+            <a href="category.html" class="text-decoration-none text-black">
+            <div class="card border-0 rounded-4 position-relative overflow-hidden style-card">
+              <img src="images/casual.png" alt="" class="card-img img-casual" style="object-fit: cover;">
+              <div class="card-img-overlay">
+                <div class="card-title fw-bold ms-3">Casual</div>
+              </div>
+            </div>
+            </a>
+          </div>
+          <div class="col-8">
+            <a href="category.html" class="text-decoration-none text-black">
+            <div class="card border-0 rounded-4 position-relative overflow-hidden style-card">
+              <img src="images/formal.png" alt="" class="card-img img-formal" style="object-fit: cover;">
+              <div class="card-img-overlay">
+                <div class="card-title fw-bold ms-3">Formal</div>
+              </div>
+            </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="row mx-3 mb-3 gy-3">
+          <div class="col-8">
+            <a href="category.html" class="text-decoration-none text-black">
+            <div class="card border-0 rounded-4 position-relative overflow-hidden style-card">
+              <img src="images/party.png" alt="" class="card-img img-party" style="object-fit: cover;">
+              <div class="card-img-overlay">
+                <div class="card-title fw-bold ms-3">Party</div>
+              </div>
+            </div>
+            </a>
+          </div>
+          <div class="col-4">
+            <a href="category.html" class="text-decoration-none text-black">
+            <div class="card border-0 rounded-4 position-relative overflow-hidden style-card">
+              <img src="images/gym.png" alt="" class="card-img img-gym" style="object-fit: cover;">
+              <div class="card-img-overlay">
+                <div class="card-title fw-bold ms-5">Gym</div>
+              </div>
+            </div>
+            </a>
           </div>
         </div>
       </div>
