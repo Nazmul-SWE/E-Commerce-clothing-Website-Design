@@ -1,9 +1,9 @@
-// 
+
 //  SHOP.CO - main stylesheet
 //  bootstrap does most of the heavy lifting, this file only
 //  has the bits that bootstrap can't do out of the box
 //  (all sizes are taken straight from the figma file)
-// 
+
 
 
 //  colours i keep reusing 
@@ -17,7 +17,7 @@ $sale-red-bg:  #FF33331A;
 $verified:     #01AB31;
 
 
-//  fonts 
+// fonts 
 // satoshi comes from cdnfonts (linked in the html head)
 body {
     font-family: 'satoshi', serif;
@@ -27,12 +27,12 @@ body {
 @font-face {
     font-family: "Integral CF";
     src:
-        url(../webfont/IntegralCF/IntegralCFBold.woff2) format("woff2"),
-        url(../webfont/IntegralCF/IntegralCFBold.woff) format("woff");
+        url(../webfonts/IntegralCF/IntegralCFBold.woff2) format("woff2"),
+        url(../webfonts/IntegralCF/IntegralCFBold.woff) format("woff");
 }
 
 
-// small helpers
+//  small helpers 
 .small-txt {
     font-size: 14px;
 }
@@ -48,7 +48,7 @@ body {
 }
 
 
-// navbar 
+//navbar 
 // default toggler icon is grey, figma wants it pure black
 .toggler-dark {
     --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba(0, 0, 0, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
@@ -72,7 +72,7 @@ body {
 }
 
 
-// hero / header 
+// hero / header
 .hero {
     background-color: $hero-bg;
     height: 663px;
@@ -123,3 +123,10 @@ body {
 //  responsive stuff
 //  TODO: tablet + mobile, will do this later
 // 
+
+// mobile (landscape) - top promo bar only, hero is still TODO
+@media (max-width: 768px) {
+    .promo-text {
+        font-size: 12px;
+    }
+}
