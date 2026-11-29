@@ -85,7 +85,6 @@ body {
 // hero / header
 .hero {
     background-color: $hero-bg;
-    height: 663px;
 }
 
 .hero-title {
@@ -100,15 +99,6 @@ body {
 
 .vr.stat-sep {
     opacity: 10%;
-}
-
-// image box - moved it a bit so it lines up with the text
-.hero-img-wrap {
-    position: relative;
-    top: 70px;
-    left: -50px;
-    // width: 100%;
-    // margin: 0 auto;
 }
 
 // the two little stars floating on the hero image
@@ -135,7 +125,7 @@ body {
 }
 
 
-//product cards
+//product cards 
 .product-thumb {
     position: relative;
     left: 14px;
@@ -167,14 +157,119 @@ body {
 }
 
 
-// 
-//  responsive stuff
-//  TODO: tablet + mobile, will do this later
-// 
 
-// mobile (landscape) - top promo bar only, hero is still TODO
+//  responsive stuff (big screens -> small screens)
+
+
+// laptops
+@media (max-width: 1380px) {
+    .hero .hero-img-wrap img {
+        height: 580px !important;
+        object-position: 92% !important;
+    }
+
+    .hero .star-sm {
+        left: 20px;
+    }
+}
+
+// small laptops
+@media (max-width: 1200px) {
+    .hero-title {
+        font-size: 50px !important;
+    }
+
+    .hero-desc {
+        font-size: 14px !important;
+    }
+
+    .hero {
+        .hero-img-wrap img {
+            height: 500px !important;
+            object-position: 90% !important;
+        }
+
+        .star-lg {
+            height: 76px;
+            width: 76px;
+        }
+
+        .star-sm {
+            height: 44px;
+            width: 44px;
+            top: 250px;
+            left: 30px;
+        }
+    }
+}
+
+// tablets
+@media (max-width: 992px) {
+    .hero {
+        .btn {
+            width: 100% !important;
+        }
+
+        .hero-img-wrap img {
+            height: 660px !important;
+        }
+    }
+}
+
+// mobile (landscape)
 @media (max-width: 768px) {
     .promo-text {
         font-size: 12px;
+    }
+
+    .hero-title {
+        font-size: 36px !important;
+        line-height: 34px;
+    }
+
+    .hero {
+        .hero-img-wrap img {
+            height: 500px !important;
+        }
+
+        .star-lg {
+            height: 76px;
+            width: 76px;
+        }
+
+        .star-sm {
+            height: 44px;
+            width: 44px;
+            top: 300px;
+        }
+    }
+}
+
+// small phones
+@media (max-width: 524px) {
+    .hero {
+        .hero-img-wrap img {
+            height: 448px !important;
+            object-position: 90% !important;
+        }
+
+        .star-lg {
+            top: 40px;
+            right: 15px;
+        }
+
+        .star-sm {
+            top: 150px;
+            left: 30px;
+        }
+    }
+
+    .hero-stats {
+        gap: 2rem !important;
+    }
+
+    .hero-stat {
+        h2 { font-size: 24px !important; }
+        p  { font-size: 12px !important; }
     }
 }
