@@ -6,7 +6,7 @@
 
 
 
-//colours i keep reusing 
+// colours i keep reusing 
 $ink:          #000;
 $text-muted:   #00000099;   // 60% black - used for most paragraph text
 $text-faded:   #00000066;   // 40% black - old price
@@ -63,7 +63,7 @@ body {
 }
 
 
-// navbar 
+//navbar 
 // default toggler icon is grey, figma wants it pure black
 .toggler-dark {
     --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba(0, 0, 0, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
@@ -87,7 +87,7 @@ body {
 }
 
 
-// hero / header 
+//hero / header 
 .hero {
     background-color: $hero-bg;
 }
@@ -130,7 +130,7 @@ body {
 }
 
 
-// product cards 
+//product cards
 .product-thumb img {
     height: 298px;
 }
@@ -151,7 +151,7 @@ body {
 }
 
 
-// browse by style 
+// browse by style
 .style-box {
     background-color: $grey-bg;
 }
@@ -197,7 +197,7 @@ body {
 }
 
 
-//customer reviews
+// customer reviews
 .review-track {
     justify-content: center;
 }
@@ -220,6 +220,43 @@ body {
     backdrop-filter: blur(1px);
     width: 13%;
     z-index: 2;
+}
+
+
+// footer 
+.site-footer {
+    background-color: $grey-bg;
+}
+
+.newsletter-box {
+    margin-top: -110px;   // pulls the black box up over the section above
+}
+
+.newsletter-input {
+    height: 48px;
+}
+
+.social-links {
+    .ring {
+        opacity: 20%;
+    }
+
+    .fill {
+        font-size: 2.3rem;
+    }
+}
+
+.footer-col-title {
+    letter-spacing: 3px;
+}
+
+.footer-links a {
+    opacity: 60%;
+}
+
+.pay-methods a {
+    width: 46.61px;
+    height: 30.03px;
 }
 
 
@@ -339,6 +376,18 @@ body {
 
     .review-track {
         justify-content: start;
+    }
+
+    .copy-note {
+        text-align: center;
+    }
+
+    .pay-methods {
+        justify-content: center !important;
+    }
+
+    .newsletter-box {
+        margin-top: -150px !important;
     }
 }
 
