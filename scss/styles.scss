@@ -6,7 +6,7 @@
 
 
 
-//colours i keep reusing
+//colours i keep reusing 
 $ink:          #000;
 $text-muted:   #00000099;   // 60% black - used for most paragraph text
 $text-faded:   #00000066;   // 40% black - old price
@@ -17,7 +17,7 @@ $sale-red-bg:  #FF33331A;
 $verified:     #01AB31;
 
 
-// fonts 
+//fonts 
 // satoshi comes from cdnfonts (linked in the html head)
 body {
     font-family: 'satoshi', serif;
@@ -32,7 +32,7 @@ body {
 }
 
 
-//small helpers
+//small helpers 
 .small-txt {
     font-size: 14px;
 }
@@ -63,7 +63,7 @@ body {
 }
 
 
-//navbar 
+// navbar 
 // default toggler icon is grey, figma wants it pure black
 .toggler-dark {
     --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba(0, 0, 0, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
@@ -75,12 +75,6 @@ body {
 
 .brand-name {
     text-align: start;
-    position: relative;
-    top: 5px;
-}
-
-.alert-dismissible .btn-close {
-    top: -8px;
 }
 
 .nav-search {
@@ -93,7 +87,7 @@ body {
 }
 
 
-//hero / header 
+// hero / header 
 .hero {
     background-color: $hero-bg;
 }
@@ -110,14 +104,13 @@ body {
 
 .vr.stat-sep {
     opacity: 10%;
-    align-self: flex-start;
 }
 
 // the two little stars floating on the hero image
 .hero {
     .star-lg {
-        top: 80px;
-        right: 40px;
+        top: 120px;
+        right: 5px;
         height: 104px;
         width: 104px;
     }
@@ -131,21 +124,13 @@ body {
 }
 
 
-//brands strip 
+//brands strip
 .brand-strip {
     background-color: $ink;
-
-    .row {
-        margin-left: 1.5rem;
-    }
-
-    .row > div:nth-child(4) img {
-        margin-top: 8px;
-    }
 }
 
 
-//product cards 
+// product cards 
 .product-thumb img {
     height: 298px;
 }
@@ -166,32 +151,7 @@ body {
 }
 
 
-// new arrivals tweaks
-.arrivals {
-    .section-title {
-        padding-left: 1.5rem;
-    }
-
-    .off-badge {
-        align-self: flex-end;
-    }
-}
-
-// top selling tweaks
-.best-sellers {
-    .rating p {
-        position: relative;
-        top: 3px;
-    }
-
-    .price-old {
-        position: relative;
-        top: -3px;
-    }
-}
-
-
-// browse by style
+// browse by style 
 .style-box {
     background-color: $grey-bg;
 }
@@ -233,7 +193,33 @@ body {
 .img-gym {
     position: absolute;
     top: -45%;
-    left: 32%;
+    left: 25%;
+}
+
+
+//customer reviews
+.review-track {
+    justify-content: center;
+}
+
+.review-card {
+    height: 100%;
+}
+
+.review-text {
+    font-weight: 400;
+    color: $text-muted;
+}
+
+.verified-ico {
+    color: $verified;
+}
+
+// blurry fade on the left / right side of the slider
+.fade-edge {
+    backdrop-filter: blur(1px);
+    width: 13%;
+    z-index: 2;
 }
 
 
@@ -350,6 +336,10 @@ body {
 
     .img-party { top: -70%; }
     .img-gym   { top: -150%; }
+
+    .review-track {
+        justify-content: start;
+    }
 }
 
 // small phones
