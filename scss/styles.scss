@@ -1,12 +1,12 @@
-
+ 
 //  SHOP.CO - main stylesheet
 //  bootstrap does most of the heavy lifting, this file only
 //  has the bits that bootstrap can't do out of the box
 //  (all sizes are taken straight from the figma file)
+ 
 
 
-
-// colours i keep reusing 
+// colours i keep reusing  
 $ink:          #000;
 $text-muted:   #00000099;   // 60% black - used for most paragraph text
 $text-faded:   #00000066;   // 40% black - old price
@@ -17,7 +17,7 @@ $sale-red-bg:  #FF33331A;
 $verified:     #01AB31;
 
 
-//fonts 
+// fonts  
 // satoshi comes from cdnfonts (linked in the html head)
 body {
     font-family: 'satoshi', serif;
@@ -32,7 +32,7 @@ body {
 }
 
 
-//small helpers 
+// small helpers 
 .small-txt {
     font-size: 14px;
 }
@@ -57,13 +57,17 @@ body {
     color: $text-muted;
 }
 
+.divider-soft {
+    opacity: 0.1;
+}
+
 // hide the scrollbar on the product rows but keep them scrollable
 .h-scroll {
     scrollbar-width: none;
 }
 
 
-//navbar 
+// navbar  
 // default toggler icon is grey, figma wants it pure black
 .toggler-dark {
     --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba(0, 0, 0, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
@@ -87,7 +91,7 @@ body {
 }
 
 
-//hero / header 
+// hero / header  
 .hero {
     background-color: $hero-bg;
 }
@@ -124,13 +128,13 @@ body {
 }
 
 
-//brands strip
+// brands strip 
 .brand-strip {
     background-color: $ink;
 }
 
 
-//product cards
+// product cards  
 .product-thumb img {
     height: 298px;
 }
@@ -151,7 +155,7 @@ body {
 }
 
 
-// browse by style
+// browse by style 
 .style-box {
     background-color: $grey-bg;
 }
@@ -197,7 +201,7 @@ body {
 }
 
 
-// customer reviews
+// customer reviews 
 .review-track {
     justify-content: center;
 }
@@ -223,7 +227,43 @@ body {
 }
 
 
-// footer 
+//  category page 
+.filter-panel {
+    --bs-offcanvas-height: 85vh;
+    overflow-y: auto;
+}
+
+.filter-ico {
+    opacity: 40%;
+}
+
+// fake price slider
+.range-wrap {
+    padding: 12px;
+}
+
+.progress.range-track {
+    height: 6px;
+}
+
+.progress-bar.price-range-bar {
+    width: 60%;
+    margin-left: 20%;
+}
+
+.range-handle {
+    top: 20%;
+
+    p {
+        font-weight: 500;
+    }
+}
+
+.handle-min { left: 20%; }
+.handle-max { left: 70%; }
+
+
+//  footer 
 .site-footer {
     background-color: $grey-bg;
 }
@@ -260,9 +300,9 @@ body {
 }
 
 
-
+ 
 //  responsive stuff (big screens -> small screens)
-
+ 
 
 // laptops
 @media (max-width: 1380px) {
@@ -389,6 +429,10 @@ body {
     .newsletter-box {
         margin-top: -150px !important;
     }
+
+    .price-range-bar {
+        width: 54% !important;
+    }
 }
 
 // small phones
@@ -444,6 +488,10 @@ body {
         top: -65%;
         left: 20%;
         transform: scale(0.85);
+    }
+
+    .price-range-bar {
+        width: 55% !important;
     }
 
     .rating {

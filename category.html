@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://fonts.cdnfonts.com/css/satoshi" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/font-awesome.css" />
+    <link rel="stylesheet" href="css/bootstrap.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <title>SHOP.CO</title>
+  </head>
+  <body>
+    <!-- top promo bar -->
+    <div class="alert bg-black alert-dismissible rounded-0 fade show d-flex justify-content-center align-items-center p-3" role="alert">
+      <div class="promo-text text-white text-center small-txt">
+        Sign up and get 20% off to your first order. <a href="index.html#footer" class="alert-link text-white">Sign Up Now</a>
+      </div>
+
+      <button type="button" class="btn-close btn-close-white d-md-block d-none" data-bs-dismiss="alert"></button>
+    </div>
+
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg bg-white sticky-top">
+      <div class="container">
+        <!-- burger (mobile only) -->
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon toggler-dark"></span>
+        </button>
+
+        <!-- logo -->
+        <a href="index.html" class="navbar-brand">
+          <h2 class="text-black font-integral fs-2 brand-name">SHOP.CO</h2>
+        </a>
+
+        <!-- search + cart / profile icons -->
+        <div class="nav-actions d-flex gap-4 align-items-center justify-content-end flex-grow-1 ms-lg-4 order-lg-3">
+          <div class="input-group rounded-pill overflow-hidden d-none d-lg-flex flex-grow-1 nav-search">
+            <span class="input-group-text border-0 search-ico"><i class="fas fa-search"></i></span>
+            <input type="text" class="form-control border-0" style="background-color:#F0F0F0;" placeholder="Search for products...">
+          </div>
+
+          <div class="nav-icons d-flex align-items-center gap-3">
+            <img src="images/search.svg" class="d-lg-none" alt="search">
+            <img src="images/cart.svg" alt="cart">
+            <img src="images/user.svg" alt="user">
+          </div>
+        </div>
+
+        <!-- menu links -->
+        <div class="collapse navbar-collapse flex-grow-0 order-lg-2" id="mainMenu">
+          <ul class="navbar-nav gap-lg-3 flex-grow-1 mx-auto mx-xl-5 justify-content-center align-items-center">
+            <li class="nav-item">
+              <div class="dropdown">
+                <button class="btn bg-white" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Shop <i class="fas fa-chevron-down"></i>
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="category.html">Casual</a></li>
+                  <li><a class="dropdown-item" href="category.html">Formal</a></li>
+                  <li><a class="dropdown-item" href="category.html">Party</a></li>
+                  <li><a class="dropdown-item" href="category.html">Gym</a></li>
+                </ul>
+              </div>
+            </li>
+            <li class="nav-item">
+              <a href="index.html#top-selling" class="nav-link text-black">On Sale</a>
+            </li>
+            <li class="nav-item">
+              <a href="index.html#new-arrivals" class="nav-link text-black">New Arrivals</a>
+            </li>
+            <li class="nav-item">
+              <a href="index.html#brands" class="nav-link text-black">Brands</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ===== CATEGORY PAGE ===== -->
+    <section class="mb-8">
+      <div class="container">
+        <hr class="mt-2 mb-4 divider-soft">
+        <!-- breadcrumb -->
+        <div class="row">
+          <nav style="--bs-breadcrumb-divider: url(&#34;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 8 8' %3E%3Cpath d='M2.5 0.5L5.5 4 2.5 7.5' fill='none' stroke='%236c757d' stroke-width='0.8'/%3E%3C/svg%3E&#34;);" aria-label="breadcrumb">
+            <ol class="breadcrumb small-txt">
+              <li class="breadcrumb-item">
+                <a href="index.html" class="text-decoration-none" style="color: #00000099;">Home</a>
+              </li>
+              <li class="breadcrumb-item active">
+                <a href="category.html" class="text-black text-decoration-none">Casual</a>
+              </li>
+            </ol>
+          </nav>
+        </div>
+
+        <!-- left = filters, right = products -->
+        <div class="row align-items-start">
+          <!-- filters sidebar (turns into a bottom offcanvas on mobile) -->
+          <div class="col-md-3 p-3 border rounded-4 filter-panel offcanvas-md offcanvas-bottom" id="filterPanel" tabindex="-1">
+            <div class="filter-head d-flex justify-content-between">
+              <h2 class="fs-5 fw-bold mb-0">Filters</h2>
+              <img src="images/filter-black.svg" alt="" class="img-fluid d-none d-md-block filter-ico">
+              <button type="button" class="btn-close d-md-none" data-bs-dismiss="offcanvas" data-bs-target="#filterPanel"></button>
+            </div>
+
+            <hr class="my-4 divider-soft">
+
+            <!-- product types -->
+            <div class="filter-group">
+              <div class="dropdown filter-dropdown">
+                <button class="btn bg-white fs-6 d-flex justify-content-between align-items-center w-100" type="button" data-bs-toggle="dropdown" style="color: #00000099;">
+                  <span>T-shirts</span>
+                  <i class="fas fa-chevron-right fa-sm"></i>
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item">Solid T-shirts</a></li>
+                  <li><a class="dropdown-item">Graphic T-shirts</a></li>
+                  <li><a class="dropdown-item">Striped T-shirts</a></li>
+                </ul>
+              </div>
+
+              <div class="dropdown filter-dropdown">
+                <button class="btn bg-white fs-6 d-flex justify-content-between align-items-center w-100" type="button" data-bs-toggle="dropdown" style="color: #00000099;">
+                  <span>Shorts</span>
+                  <i class="fas fa-chevron-right fa-sm"></i>
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item">Solid Shorts</a></li>
+                  <li><a class="dropdown-item">Bermuda Shorts</a></li>
+                  <li><a class="dropdown-item">Regular Shorts</a></li>
+                </ul>
+              </div>
+
+              <div class="dropdown filter-dropdown">
+                <button class="btn bg-white fs-6 d-flex justify-content-between align-items-center w-100" type="button" data-bs-toggle="dropdown" style="color: #00000099;">
+                  <span>Shirts</span>
+                  <i class="fas fa-chevron-right fa-sm"></i>
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item">Solid Shirts</a></li>
+                  <li><a class="dropdown-item">Checkered Shirts</a></li>
+                  <li><a class="dropdown-item">Striped Shirts</a></li>
+                </ul>
+              </div>
+
+              <div class="dropdown filter-dropdown">
+                <button class="btn bg-white fs-6 d-flex justify-content-between align-items-center w-100" type="button" data-bs-toggle="dropdown" style="color: #00000099;">
+                  <span>Hoodie</span>
+                  <i class="fas fa-chevron-right fa-sm"></i>
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item">Solid Hoodie</a></li>
+                  <li><a class="dropdown-item">Graphic Hoodie</a></li>
+                  <li><a class="dropdown-item">Heavy Hoodie</a></li>
+                </ul>
+              </div>
+
+              <div class="dropdown filter-dropdown">
+                <button class="btn bg-white fs-6 d-flex justify-content-between align-items-center w-100" type="button" data-bs-toggle="dropdown" style="color: #00000099;">
+                  <span>Jeans</span>
+                  <i class="fas fa-chevron-right fa-sm"></i>
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item">Regular Fit Jeans</a></li>
+                  <li><a class="dropdown-item">Skinny Fit Jeans</a></li>
+                  <li><a class="dropdown-item">Loose Fit Jeans</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <hr class="my-4 divider-soft">
+
+            <!-- price -->
+            <div class="filter-price pb-4">
+              <button class="btn bg-white fs-5 text-black d-flex justify-content-between align-items-center w-100" type="button" data-bs-toggle="dropdown" style="color: #00000099;">
+                <span class="fw-bold">Price</span>
+                <i class="fas fa-chevron-up fa-xs"></i>
+              </button>
+              <div class="position-relative range-wrap">
+                <div class="progress range-track" role="progressbar">
+                  <div class="progress-bar text-bg-dark price-range-bar"></div>
+                </div>
+                <div class="range-handle d-flex flex-column justify-content-center align-items-center gap-1 position-absolute handle-min">
+                  <i class="fas fa-circle text-black"></i>
+                  <p class="small-txt text-black">$50</p>
+                </div>
+                <div class="range-handle d-flex flex-column justify-content-center align-items-center gap-1 position-absolute handle-max">
+                  <i class="fas fa-circle text-black"></i>
+                  <p class="small-txt text-black">$200</p>
+                </div>
+              </div>
+            </div>
+
+            <hr class="my-4 divider-soft">
+
+            <!-- colours -->
+            <div class="filter-colors">
+              <button class="btn bg-white fs-5 text-black d-flex justify-content-between align-items-center w-100" type="button" data-bs-toggle="dropdown" style="color: #00000099;">
+                <span class="fw-bold">Colors</span>
+                <i class="fas fa-chevron-up fa-xs"></i>
+              </button>
+
+              <div class="px-3 py-2 d-flex flex-wrap gap-3">
+                <button class="btn rounded-circle" style="height: 37px; width: 37px; background-color: #00c12a; border: solid 2px #00000033;"></button>
+                <button class="btn rounded-circle" style="height: 37px; width: 37px; background-color: #F50606; border: solid 2px #00000033;"></button>
+                <button class="btn rounded-circle" style="height: 37px; width: 37px; background-color: #F5DD06; border: solid 2px #00000033;"></button>
+                <button class="btn rounded-circle" style="height: 37px; width: 37px; background-color: #F57906; border: solid 2px #00000033;"></button>
+                <button class="btn rounded-circle" style="height: 37px; width: 37px; background-color: #06CAF5; border: solid 2px #00000033;"></button>
+                <button class="btn rounded-circle d-flex align-items-center justify-content-center text-white" style="height: 37px; width: 37px; background-color: #063AF5; border: solid 2px #00000033;">
+                  <i class="fas fa-check"></i>
+                </button>
+                <button class="btn rounded-circle" style="height: 37px; width: 37px; background-color: #7D06F5; border: solid 2px #00000033;"></button>
+                <button class="btn rounded-circle" style="height: 37px; width: 37px; background-color: #F506A4; border: solid 2px #00000033;"></button>
+                <button class="btn rounded-circle" style="height: 37px; width: 37px; background-color: #FFFFFF; border: solid 2px #00000033;"></button>
+                <button class="btn rounded-circle" style="height: 37px; width: 37px; background-color: #000000; border: solid 2px #00000033;"></button>
+              </div>
+            </div>
+
+            <hr class="my-4 divider-soft">
+
+            <!-- sizes -->
+            <div class="filter-sizes">
+              <button class="btn bg-white fs-5 text-black d-flex justify-content-between align-items-center w-100" type="button" data-bs-toggle="dropdown" style="color: #00000099;">
+                <span class="fw-bold">Size</span>
+                <i class="fas fa-chevron-up fa-xs"></i>
+              </button>
+
+              <div class="d-flex flex-wrap gap-2 p-2">
+                <a class="btn btn-light rounded-5" style="padding: 10px 20px 10px 20px; font-size: 14px; color: #00000099;">XX-Small</a>
+                <a class="btn btn-light rounded-5" style="padding: 10px 20px 10px 20px; font-size: 14px; color: #00000099;">X-Small</a>
+                <a class="btn btn-light rounded-5" style="padding: 10px 20px 10px 20px; font-size: 14px; color: #00000099;">Small</a>
+                <a class="btn btn-light rounded-5" style="padding: 10px 20px 10px 20px; font-size: 14px; color: #00000099;">Medium</a>
+                <a class="btn btn-dark rounded-5" style="padding: 10px 20px 10px 20px; font-size: 14px; color: #fff;">Large</a>
+                <a class="btn btn-light rounded-5" style="padding: 10px 20px 10px 20px; font-size: 14px; color: #00000099;">X-Large</a>
+                <a class="btn btn-light rounded-5" style="padding: 10px 20px 10px 20px; font-size: 14px; color: #00000099;">XX-Large</a>
+                <a class="btn btn-light rounded-5" style="padding: 10px 20px 10px 20px; font-size: 14px; color: #00000099;">3X-Large</a>
+                <a class="btn btn-light rounded-5" style="padding: 10px 20px 10px 20px; font-size: 14px; color: #00000099;">4X-Large</a>
+              </div>
+            </div>
+
+            <hr class="my-4 divider-soft">
+
+            <!-- dress style -->
+            <div class="filter-style">
+              <button class="btn bg-white fs-5 text-black d-flex justify-content-between align-items-center w-100" type="button" data-bs-toggle="dropdown" style="color: #00000099;">
+                <span class="fw-bold">Dress Style</span>
+                <i class="fas fa-chevron-up fa-xs"></i>
+              </button>
+
+              <div class="dropdown filter-dropdown mt-1">
+                <button class="btn bg-white fs-6 d-flex justify-content-between align-items-center w-100" type="button" data-bs-toggle="dropdown" style="color: #00000099;">
+                  <span>Casual</span>
+                  <i class="fas fa-chevron-right fa-sm"></i>
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item">T-shirts</a></li>
+                  <li><a class="dropdown-item">Shirts</a></li>
+                  <li><a class="dropdown-item">Jeans</a></li>
+                </ul>
+              </div>
+
+              <div class="dropdown filter-dropdown">
+                <button class="btn bg-white fs-6 d-flex justify-content-between align-items-center w-100" type="button" data-bs-toggle="dropdown" style="color: #00000099;">
+                  <span>Formal</span>
+                  <i class="fas fa-chevron-right fa-sm"></i>
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item">Shirts</a></li>
+                  <li><a class="dropdown-item">Trousers</a></li>
+                </ul>
+              </div>
+
+              <div class="dropdown filter-dropdown">
+                <button class="btn bg-white fs-6 d-flex justify-content-between align-items-center w-100" type="button" data-bs-toggle="dropdown" style="color: #00000099;">
+                  <span>Party</span>
+                  <i class="fas fa-chevron-right fa-sm"></i>
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item">T-Shirts</a></li>
+                  <li><a class="dropdown-item">Shirts</a></li>
+                  <li><a class="dropdown-item">Trousers</a></li>
+                </ul>
+              </div>
+
+              <div class="dropdown filter-dropdown">
+                <button class="btn bg-white fs-6 d-flex justify-content-between align-items-center w-100" type="button" data-bs-toggle="dropdown" style="color: #00000099;">
+                  <span>Gym</span>
+                  <i class="fas fa-chevron-right fa-sm"></i>
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item">T-shirts</a></li>
+                  <li><a class="dropdown-item">Trousers</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- apply btn -->
+            <div class="d-grid py-3">
+              <button class="btn btn-dark text-white rounded-5 small-txt" style="height: 48px; font-weight: 500;">
+                Apply Filter
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer id="footer" class="site-footer pt-1 pb-5">
+      <div class="container">
+        <!-- newsletter box - sits half on top of the section above (negative margin in css) -->
+        <div class="newsletter-box mx-4 mb-4">
+          <div class="row bg-black rounded-4 p-lg-5 p-2 py-4 gy-3">
+            <div class="col-md-6">
+              <h2 class="font-integral fs-1 text-white text-uppercase">Stay Upto date about our latest offers</h2>
+            </div>
+
+            <div class="col-md-4 offset-md-2 d-flex flex-column gap-3">
+              <form>
+                <div class="input-group rounded-pill overflow-hidden d-flex newsletter-input">
+                  <span class="input-group-text border-0 bg-white ps-3"><img src="images/email.svg" alt=""></span>
+                  <input type="email" class="form-control border-0 fs-6" placeholder="Enter your email address">
+                </div>
+              </form>
+              <div class="d-grid">
+                <button class="btn btn-light text-black rounded-5 fs-6" style="height: 48px; font-weight: 500;">
+                  Subscribe to Newsletter
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- footer main area -->
+        <div class="row py-3 gy-4">
+          <!-- logo + about + socials -->
+          <div class="col-md-3 d-flex flex-column justify-content-space-between gap-2">
+            <h2 class="font-integral fs-2 ms-2">SHOP.CO</h2>
+            <p class="fs-6 ms-2 txt-muted">We have clothes that suits your style and which you’re proud to wear. From women to men.</p>
+            <div class="social-links mt-2">
+              <span class="fa-stack fa-lg">
+                <a href="https://twitter.com" target="_blank">
+                  <i class="fas fa-circle fa-stack-2x text-black ring"></i>
+                  <i class="fas fa-circle fa-stack-1x text-white fill"></i>
+                  <i class="fab fa-twitter fa-stack-1x text-black"></i>
+                </a>
+              </span>
+              <span class="fa-stack fa-lg">
+                <a href="https://facebook.com" target="_blank">
+                  <i class="fas fa-circle fa-stack-2x text-black ring"></i>
+                  <i class="fas fa-circle fa-stack-1x text-black fill"></i>
+                  <i class="fab fa-facebook-f fa-stack-1x text-white"></i>
+                </a>
+              </span>
+              <span class="fa-stack fa-lg">
+                <a href="https://instagram.com" target="_blank">
+                  <i class="fas fa-circle fa-stack-2x text-black ring"></i>
+                  <i class="fas fa-circle fa-stack-1x text-white fill"></i>
+                  <i class="fab fa-instagram fa-stack-1x text-black"></i>
+                </a>
+              </span>
+              <span class="fa-stack fa-lg">
+                <a href="https://github.com" target="_blank">
+                  <i class="fas fa-circle fa-stack-2x text-black ring"></i>
+                  <i class="fas fa-circle fa-stack-1x text-white fill"></i>
+                  <i class="fab fa-github fa-stack-1x text-black"></i>
+                </a>
+              </span>
+            </div>
+          </div>
+
+          <!-- link columns -->
+          <div class="col-md-8 offset-md-1">
+            <div class="row">
+              <div class="col-md-3 col-6 my-2">
+                <h2 class="fs-6 text-uppercase text-black mb-4 footer-col-title">Company</h2>
+                <ul class="list-unstyled d-flex flex-column gap-3 footer-links">
+                  <li>
+                    <a href="#" class="text-decoration-none text-black">About</a>
+                  </li>
+                  <li>
+                    <a href="#" class="text-decoration-none text-black">Features</a>
+                  </li>
+                  <li>
+                    <a href="#" class="text-decoration-none text-black">Works</a>
+                  </li>
+                  <li>
+                    <a href="#" class="text-decoration-none text-black">Career</a>
+                  </li>
+                </ul>
+              </div>
+              <div class="col-md-3 col-6 my-2">
+                <h2 class="fs-6 text-uppercase text-black mb-4 footer-col-title">Help</h2>
+                <ul class="list-unstyled d-flex flex-column gap-3 footer-links">
+                  <li>
+                    <a href="#" class="text-decoration-none text-black">Customer Support</a>
+                  </li>
+                  <li>
+                    <a href="#" class="text-decoration-none text-black">Delivery Details</a>
+                  </li>
+                  <li>
+                    <a href="#" class="text-decoration-none text-black">Terms & Conditions</a>
+                  </li>
+                  <li>
+                    <a href="#" class="text-decoration-none text-black">Privacy Policy</a>
+                  </li>
+                </ul>
+              </div>
+              <div class="col-md-3 col-6 my-2">
+                <h2 class="fs-6 text-uppercase text-black mb-4 footer-col-title">FAQ</h2>
+                <ul class="list-unstyled d-flex flex-column gap-3 footer-links">
+                  <li>
+                    <a href="#" class="text-decoration-none text-black">Account</a>
+                  </li>
+                  <li>
+                    <a href="#" class="text-decoration-none text-black">Manage Deliveries</a>
+                  </li>
+                  <li>
+                    <a href="#" class="text-decoration-none text-black">Orders</a>
+                  </li>
+                  <li>
+                    <a href="#" class="text-decoration-none text-black">Payments</a>
+                  </li>
+                </ul>
+              </div>
+              <div class="col-md-3 col-6 my-2">
+                <h2 class="fs-6 text-uppercase text-black mb-4 footer-col-title">Resources</h2>
+                <ul class="list-unstyled d-flex flex-column gap-3 footer-links">
+                  <li>
+                    <a href="#" class="text-decoration-none text-black">Free eBooks</a>
+                  </li>
+                  <li>
+                    <a href="#" class="text-decoration-none text-black">Development Tutorial</a>
+                  </li>
+                  <li>
+                    <a href="#" class="text-decoration-none text-black">How to - Blog</a>
+                  </li>
+                  <li>
+                    <a href="#" class="text-decoration-none text-black">Youtube Playlist</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <hr>
+        <!-- bottom line - copyright & payment icons -->
+        <div class="row py-3 gy-3 justify-content-center align-items-center">
+          <div class="col-md-6 copy-note">
+            <p class="small-txt m-0 txt-muted">
+              Shop.co &copy; 2000-2023, All Rights Reserved
+            </p>
+          </div>
+
+          <div class="col-md-6 d-flex justify-content-end gap-3 pay-methods">
+            <a href="" class="text-decoration-none bg-white d-flex justify-content-center align-items-center rounded-3">
+              <img src="images/visa.svg" class="img-fluid" alt="">
+            </a>
+            <a href="" class="text-decoration-none bg-white d-flex justify-content-center align-items-center rounded-3">
+              <img src="images/mastercard.svg" class="img-fluid" alt="">
+            </a>
+            <a href="" class="text-decoration-none bg-white d-flex justify-content-center align-items-center rounded-3">
+              <img src="images/paypal.svg" class="img-fluid" alt="">
+            </a>
+            <a href="" class="text-decoration-none bg-white d-flex justify-content-center align-items-center rounded-3">
+              <img src="images/applepay.svg" class="img-fluid" alt="">
+            </a>
+            <a href="" class="text-decoration-none bg-white d-flex justify-content-center align-items-center rounded-3">
+              <img src="images/gpay.svg" class="img-fluid" alt="">
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
