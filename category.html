@@ -305,6 +305,294 @@
             </div>
           </div>
 
+          <!-- product listing -->
+          <div class="col-md-9 px-3" id="productList">
+            <div class="listing-head d-flex justify-content-between align-items-center">
+              <h2 class="fs-2 fw-bold">Casual</h2>
+              <div class="listing-tools d-flex align-items-center gap-3">
+                <p class="fs-6 mb-0 txt-muted">Showing 1-10 of 100 Products</p>
+                <div class="d-md-flex align-items-center d-none">
+                  <p class="fs-6 mb-0 text-nowrap txt-muted">Sort by: </p>
+
+                  <select class="form-select border-0 p-2 text-black flex-grow-1 sort-select">
+                    <option selected>Most Popular</option>
+                    <option value="1">New Arrivals</option>
+                    <option value="2">Lowest Price</option>
+                    <option value="3">Highest Price</option>
+                  </select>
+                </div>
+
+                <button class="btn d-md-none d-flex justify-content-center align-items-center rounded-5" style="background-color: #F0F0F0; width: 32px; height: 32px;" type="button" data-bs-toggle="offcanvas" data-bs-target="#filterPanel">
+                  <img src="images/filter-black.svg" alt="">
+                </button>
+              </div>
+            </div>
+
+            <!-- 3 per row on desktop, 2 on mobile (last 3 hidden on mobile) -->
+            <div class="row row-cols-lg-3 row-cols-2 gy-2 my-2">
+              <div class="col product-col">
+                <div class="card border-0">
+                  <div class="product-thumb">
+                    <img src="images/product-1.png" alt="" class="card-img-top rounded-4 img-fluid">
+                  </div>
+                  <div class="card-body">
+                    <h2 class="card-title fw-bold fs-5 text-truncate">Gradient Graphic T-shirt</h2>
+
+                    <div class="rating d-flex gap-2">
+                      <div class="stars text-warning">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half"></i>
+                      </div>
+                      <p>3.5/<span class="txt-muted">5</span></p>
+                    </div>
+
+                    <div class="price-row d-flex gap-2">
+                      <h2 class="price-now fw-bold fs-4 text-black">$145</h2>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col product-col">
+                <div class="card border-0">
+                  <div class="product-thumb">
+                    <img src="images/product-2.png" alt="" class="card-img-top rounded-4 img-fluid">
+                  </div>
+                  <div class="card-body">
+                    <h2 class="card-title fw-bold fs-5 text-truncate">Polo with Tipping Details</h2>
+
+                    <div class="rating d-flex gap-2">
+                      <div class="stars text-warning">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half"></i>
+                      </div>
+                      <p>4.5/<span class="txt-muted">5</span></p>
+                    </div>
+
+                    <div class="price-row d-flex gap-2">
+                      <h2 class="price-now fw-bold fs-4 text-black">$180</h2>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col product-col">
+                <div class="card border-0">
+                  <div class="product-thumb">
+                    <img src="images/product-3.png" alt="" class="card-img-top rounded-4 img-fluid">
+                  </div>
+                  <div class="card-body">
+                    <h2 class="card-title fw-bold fs-5 text-truncate">Black Striped T-shirt</h2>
+
+                    <div class="rating d-flex gap-3">
+                      <div class="stars text-warning">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      </div>
+                      <p>5.0/<span class="txt-muted">5</span></p>
+                    </div>
+
+                    <div class="price-row d-flex gap-2">
+                      <h2 class="price-now fw-bold fs-4 text-black">$120</h2>
+                      <h2 class="price-old fw-bold fs-4 price-strike">$150</h2>
+                      <span class="badge rounded-pill d-inline-flex align-items-center justify-content-center off-badge">-30%</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col product-col">
+                <div class="card border-0">
+                  <div class="product-thumb">
+                    <img src="images/product-4.png" alt="" class="card-img-top rounded-4 img-fluid">
+                  </div>
+                  <div class="card-body">
+                    <h2 class="card-title fw-bold fs-5 text-truncate">Skinny Fit Jeans</h2>
+
+                    <div class="rating d-flex gap-2">
+                      <div class="stars text-warning">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half"></i>
+                      </div>
+                      <p>3.5/<span class="txt-muted">5</span></p>
+                    </div>
+
+                    <div class="price-row d-flex gap-2">
+                      <h2 class="price-now fw-bold fs-4 text-black">$240</h2>
+                      <h2 class="price-old fw-bold fs-4 price-strike">$260</h2>
+                      <span class="badge rounded-pill d-inline-flex align-items-center justify-content-center off-badge">-20%</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col product-col">
+                <div class="card border-0">
+                  <div class="product-thumb">
+                    <img src="images/product-5.png" alt="" class="card-img-top rounded-4 img-fluid">
+                  </div>
+                  <div class="card-body">
+                    <h2 class="card-title fw-bold fs-5 text-truncate">Checkered Shirt</h2>
+
+                    <div class="rating d-flex gap-2">
+                      <div class="stars text-warning">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half"></i>
+                      </div>
+                      <p>4.5/<span class="txt-muted">5</span></p>
+                    </div>
+
+                    <div class="price-row d-flex gap-2">
+                      <h2 class="price-now fw-bold fs-4 text-black">$180</h2>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col product-col">
+                <div class="card border-0">
+                  <div class="product-thumb">
+                    <img src="images/product-6.png" alt="" class="card-img-top rounded-4 img-fluid">
+                  </div>
+                  <div class="card-body">
+                    <h2 class="card-title fw-bold fs-5 text-truncate">Sleeve Striped T-shirt</h2>
+
+                    <div class="rating d-flex gap-2">
+                      <div class="stars text-warning">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half"></i>
+                      </div>
+                      <p>4.5/<span class="txt-muted">5</span></p>
+                    </div>
+
+                    <div class="price-row d-flex gap-2">
+                      <h2 class="price-now fw-bold fs-4 text-black">$130</h2>
+                      <h2 class="price-old fw-bold fs-4 price-strike">$160</h2>
+                      <span class="badge rounded-pill d-inline-flex align-items-center justify-content-center off-badge">-30%</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col d-md-block d-none product-col">
+                <div class="card border-0">
+                  <div class="product-thumb">
+                    <img src="images/product-7.png" alt="" class="card-img-top rounded-4 img-fluid">
+                  </div>
+                  <div class="card-body">
+                    <h2 class="card-title fw-bold fs-5 text-truncate">Vertical Striped Shirt</h2>
+
+                    <div class="rating d-flex gap-3">
+                      <div class="stars text-warning">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      </div>
+                      <p>5.0/<span class="txt-muted">5</span></p>
+                    </div>
+
+                    <div class="price-row d-flex gap-2">
+                      <h2 class="price-now fw-bold fs-4 text-black">$212</h2>
+                      <h2 class="price-old fw-bold fs-4 price-strike">$232</h2>
+                      <span class="badge rounded-pill d-inline-flex align-items-center justify-content-center off-badge">-20%</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col d-md-block d-none product-col">
+                <div class="card border-0">
+                  <div class="product-thumb">
+                    <img src="images/product-8.png" alt="" class="card-img-top rounded-4 img-fluid">
+                  </div>
+                  <div class="card-body">
+                    <h2 class="card-title fw-bold fs-5 text-truncate">Courage Graphic T-shirt</h2>
+
+                    <div class="rating d-flex gap-3">
+                      <div class="stars text-warning">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      </div>
+                      <p>4.0/<span class="txt-muted">5</span></p>
+                    </div>
+
+                    <div class="price-row d-flex gap-2">
+                      <h2 class="price-now fw-bold fs-4 text-black">$145</h2>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col d-md-block d-none product-col">
+                <div class="card border-0">
+                  <div class="product-thumb">
+                    <img src="images/product-9.png" alt="" class="card-img-top rounded-4 img-fluid">
+                  </div>
+                  <div class="card-body">
+                    <h2 class="card-title fw-bold fs-5 text-truncate">Loose Fit Bermuda Shorts</h2>
+
+                    <div class="rating d-flex gap-3">
+                      <div class="stars text-warning">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      </div>
+                      <p>3.0/<span class="txt-muted">5</span></p>
+                    </div>
+
+                    <div class="price-row d-flex gap-2">
+                      <h2 class="price-now fw-bold fs-4 text-black">$80</h2>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <hr class="my-4 divider-soft">
+
+            <!-- pagination -->
+            <div class="pager">
+              <div class="d-flex justify-content-between gap-2">
+                <div class="pager-btn">
+                  <a class="btn border rounded-3 small-txt text-black d-flex justify-content-center align-items-center gap-2 h-100">
+                    <i class="fas fa-arrow-left"></i>
+                    <span>Previous</span>
+                  </a>
+                </div>
+
+                <div class="btn-group pager-pages" role="group">
+                  <button type="button" class="btn border-0 rounded-3 active" style="background-color: #0000000F; color: #000000; font-weight: 500; height: 40px; width: 40px;">1</button>
+                  <button type="button" class="btn border-0 rounded-3" style="color: #00000080; font-weight: 500; height: 40px; width: 40px;">2</button>
+                  <button type="button" class="btn border-0 rounded-3 d-md-block d-none" style="color: #00000080; font-weight: 500; height: 40px; width: 40px;">3</button>
+                  <button type="button" class="btn border-0 rounded-3" style="color: #00000080; font-weight: 500; height: 40px; width: 40px;">...</button>
+                  <button type="button" class="btn border-0 rounded-3 d-md-block d-none" style="color: #00000080; font-weight: 500; height: 40px; width: 40px;">8</button>
+                  <button type="button" class="btn border-0 rounded-3" style="color: #00000080; font-weight: 500; height: 40px; width: 40px;">9</button>
+                  <button type="button" class="btn border-0 rounded-3" style="color: #00000080; font-weight: 500; height: 40px; width: 40px;">10</button>
+                </div>
+
+                <div class="pager-btn">
+                  <a class="btn border rounded-3 small-txt text-black d-flex justify-content-center align-items-center gap-2 h-100">
+                    <span>Next</span>
+                    <i class="fas fa-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
         </div>
       </div>
     </section>
